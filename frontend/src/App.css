@@ -1,0 +1,287 @@
+
+/* === Futuristic 3D Glassmorphism Theme === */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Orbitron', 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027 0%, #2c5364 100%);
+  min-height: 100vh;
+  color: #f8faff;
+  overflow-x: hidden;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: none;
+}
+
+.navbar {
+  background: rgba(30, 41, 59, 0.85);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(8px);
+  border-bottom: 2px solid rgba(255,255,255,0.08);
+  color: #fff;
+  padding: 1.2rem 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+
+.nav-brand {
+  font-weight: 900;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 16px #00ffe7, 0 0px 2px #fff;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.nav-menu button {
+  background: linear-gradient(90deg, #00ffe7 0%, #8f00ff 100%);
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 0.6rem 1.6rem;
+  border-radius: 2rem;
+  font-weight: 700;
+  box-shadow: 0 2px 12px #00ffe7a0;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
+  outline: none;
+  position: relative;
+  overflow: hidden;
+}
+.nav-menu button.active, .nav-menu button:hover {
+  background: linear-gradient(90deg, #8f00ff 0%, #00ffe7 100%);
+  box-shadow: 0 4px 24px #8f00ff80, 0 0 8px #00ffe7a0;
+  transform: scale(1.08) perspective(80px) rotateX(6deg);
+}
+
+.main-content {
+  flex: 1;
+  padding: 3rem 2rem 2rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer {
+  background: rgba(30, 41, 59, 0.85);
+  color: #fff;
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: 2rem;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  border-top: 2px solid rgba(255,255,255,0.08);
+  box-shadow: 0 -8px 32px 0 rgba(31, 38, 135, 0.17);
+}
+
+/* Glassmorphic Card */
+.home, .history, .agents, .settings {
+  background: rgba(255,255,255,0.10);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37), 0 1.5px 8px #00ffe7a0;
+  backdrop-filter: blur(16px);
+  border: 1.5px solid rgba(255,255,255,0.18);
+  padding: 2.5rem 2.5rem 2rem 2.5rem;
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
+  animation: glassFadeIn 1.2s cubic-bezier(.68,-0.55,.27,1.55);
+}
+@keyframes glassFadeIn {
+  from { opacity: 0; transform: translateY(40px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.home h1 {
+  margin-bottom: 0.5rem;
+  font-size: 2.8rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #00ffe7;
+  text-shadow: 0 2px 24px #8f00ff, 0 0px 2px #fff;
+}
+.home p {
+  color: #e0e0e0;
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+  text-shadow: 0 1px 8px #00ffe7a0;
+}
+
+/* Task Input */
+.task-input {
+  display: flex;
+  gap: 0.7rem;
+  margin-bottom: 2.5rem;
+  width: 100%;
+  max-width: 600px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 2rem;
+  box-shadow: 0 2px 12px #8f00ff40;
+  padding: 0.5rem 1rem;
+  align-items: center;
+}
+.task-input input {
+  flex: 1;
+  padding: 1rem 1.2rem;
+  border: none;
+  border-radius: 2rem;
+  font-size: 1.1rem;
+  background: rgba(255,255,255,0.18);
+  color: #fff;
+  outline: none;
+  box-shadow: 0 1px 4px #00ffe7a0 inset;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+.task-input input:focus {
+  background: rgba(0,255,231,0.12);
+  box-shadow: 0 2px 8px #8f00ff60 inset;
+}
+.task-input button {
+  padding: 0.9rem 2.2rem;
+  background: linear-gradient(90deg, #00ffe7 0%, #8f00ff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 2rem;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 700;
+  box-shadow: 0 2px 12px #00ffe7a0;
+  transition: background 0.3s, box-shadow 0.3s, transform 0.2s;
+}
+.task-input button:hover {
+  background: linear-gradient(90deg, #8f00ff 0%, #00ffe7 100%);
+  box-shadow: 0 4px 24px #8f00ff80, 0 0 8px #00ffe7a0;
+  transform: scale(1.05) perspective(80px) rotateX(6deg);
+}
+.task-input button:disabled {
+  background: #444;
+  color: #aaa;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Task List */
+.task-list ul {
+  list-style: none;
+  padding: 0;
+}
+.task-item {
+  background: rgba(255,255,255,0.13);
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.2rem;
+  border-radius: 1.5rem;
+  border-left: 6px solid #00ffe7;
+  box-shadow: 0 2px 16px #8f00ff30, 0 1.5px 8px #00ffe7a0;
+  transition: box-shadow 0.3s, border-color 0.3s, transform 0.2s;
+  animation: glassFadeIn 1.2s cubic-bezier(.68,-0.55,.27,1.55);
+}
+.task-item.status-completed {
+  border-left-color: #00ffb3;
+  box-shadow: 0 2px 16px #00ffb380, 0 1.5px 8px #00ffe7a0;
+}
+.task-item.status-failed {
+  border-left-color: #ff005c;
+  box-shadow: 0 2px 16px #ff005c80, 0 1.5px 8px #8f00ff80;
+}
+.task-item.status-pending {
+  border-left-color: #ffe600;
+  box-shadow: 0 2px 16px #ffe60080, 0 1.5px 8px #00ffe7a0;
+}
+.task-item:hover {
+  box-shadow: 0 8px 32px #00ffe7a0, 0 2px 16px #8f00ff60;
+  transform: scale(1.03) perspective(80px) rotateY(4deg);
+}
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+.status {
+  display: inline-block;
+  padding: 0.35rem 1.1rem;
+  background: linear-gradient(90deg, #00ffe7 0%, #8f00ff 100%);
+  color: #fff;
+  border-radius: 2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  box-shadow: 0 2px 8px #00ffe7a0;
+  letter-spacing: 1px;
+}
+.task-result {
+  margin-top: 1rem;
+  background: rgba(255,255,255,0.18);
+  padding: 1.2rem;
+  border-radius: 1rem;
+  border: 1px solid #00ffe7a0;
+  box-shadow: 0 1px 8px #8f00ff40;
+  color: #fff;
+  font-size: 1.05rem;
+}
+.task-result pre {
+  overflow-x: auto;
+  font-size: 0.95rem;
+  color: #00ffe7;
+}
+
+/* Agent Status */
+.agent-status {
+  margin-top: 2rem;
+}
+.agent-card {
+  background: rgba(255,255,255,0.13);
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.2rem;
+  border-radius: 1.5rem;
+  border: 1.5px solid #8f00ff80;
+  box-shadow: 0 2px 16px #8f00ff30, 0 1.5px 8px #00ffe7a0;
+  transition: box-shadow 0.3s, border-color 0.3s, transform 0.2s;
+  animation: glassFadeIn 1.2s cubic-bezier(.68,-0.55,.27,1.55);
+}
+.agent-card h4 {
+  margin-bottom: 0.5rem;
+  color: #8f00ff;
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-shadow: 0 2px 12px #00ffe7a0;
+}
+.error {
+  background: linear-gradient(90deg, #ff005c 0%, #8f00ff 100%);
+  color: #fff;
+  padding: 1.2rem;
+  border-radius: 1rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  box-shadow: 0 2px 12px #ff005c80;
+  border: 1.5px solid #ff005c80;
+  letter-spacing: 1px;
+  text-shadow: 0 1px 8px #fff2;
+  animation: glassFadeIn 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+/* Error Messages */
+.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 1rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  border: 1px solid #f5c6cb;
+}
